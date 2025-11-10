@@ -350,6 +350,6 @@ elif firmware_ID == 9:
 elif firmware_ID == 5:
    import midigeek
 elif firmware_ID == 10:
-   import midicaptain
+   import fm3_controller
 else:
     import midicaptain
